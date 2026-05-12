@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = SmartHotel360.Website
+build_property.ProjectDir = c:\Users\shubh\Downloads\SmartHotel360-Website-master\SmartHotel360-Website-master\Source\SmartHotel360.Website\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
