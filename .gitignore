@@ -3,6 +3,7 @@
 
 .buildpath
 /.htaccess
+!/.htaccess
 .project
 .settings
 .idea
